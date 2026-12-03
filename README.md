@@ -9,7 +9,7 @@ Set up as a gift by Christopher W ([@drasticstatic](https://github.com/drasticst
 
 [![Open the reading room](https://img.shields.io/badge/open-the_reading_room-4f8a63?style=flat-square)](https://findyourfeathers.github.io/reading-room-public/)
 ![Kind](https://img.shields.io/badge/Kind-public_room-1f3b2c?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--11--23-3f6e51?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--03-3f6e51?style=flat-square)
 ![For](https://img.shields.io/badge/For-visitors-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** FindYourFeathers › `reading-room-public` · public, served by GitHub Pages from `main` · twin of `reading-room` (private): only the paths an owner lists arrive here
@@ -18,6 +18,20 @@ Set up as a gift by Christopher W ([@drasticstatic](https://github.com/drasticst
 
 1. <img src="assets/icons/eye.svg" width="16" height="16" alt=""> **Read it at [findyourfeathers.github.io/reading-room-public](https://findyourfeathers.github.io/reading-room-public/).** The front page lists every page that has been shared here, and shows the door to the members' room.
 2. <img src="assets/icons/circle-dashed.svg" width="16" height="16" alt=""> **Nothing has arrived yet** if this page and the front page are the only ones here. Nothing is listed, and nothing is waiting on anyone. FindYourFeathers is a place being kept: a foundation, and nothing more yet.
+
+## <img src="assets/icons/footprints.svg" width="24" height="24" alt=""> What will arrive, and how
+
+**What.** Only pages an owner chooses. The private room's list holds examples, ready and switched off: the room's *Start here*, the proposals' *Start here*, *New to GitHub: your first hour*, and the procedures on how a change travels and who says yes. They are about how a home on GitHub is kept.
+
+**How.**
+
+1. An owner removes the `#` in front of a line in the private room's list, `PUBLIC-ALLOWLIST.txt`, by pull request. A helper never does.
+2. An owner gives the copy its key, once (`sh scripts/setup-lane-keys.sh` in the private room).
+3. On the next change there, a machine reads every listed file and copies it here. If a file cannot be read, or holds something that should not leave, nothing is copied.
+4. The copy writes `room-manifest.json`, and the front page lists the new pages by themselves.
+5. Putting the `#` back takes the page away again at the next copy.
+
+Search engines are asked not to list this room, as they are asked not to list the site kept for Heather. That changes only on Heather's word.
 
 ## <img src="assets/icons/key-round.svg" width="24" height="24" alt=""> The members' room
 
