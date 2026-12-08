@@ -1,5 +1,5 @@
 <!-- readme-standard: 2026-11-02 -->
-<img src="banner/banner.svg" alt="FindYourFeathers, the reading room, for visitors: threads grow from one point toward five others, in sage." width="100%">
+<img src="banner/banner.svg" alt="FindYourFeathers, the reading room, for visitors: threads grow from one point toward five others, in plum." width="100%">
 
 # <img src="assets/icons/door-open.svg" width="32" height="32" alt=""> FindYourFeathers · the reading room, for visitors
 
@@ -7,9 +7,9 @@
 
 Set up as a gift by Christopher W ([@drasticstatic](https://github.com/drasticstatic)). Nothing here speaks for Heather yet.
 
-[![Open the reading room](https://img.shields.io/badge/open-the_reading_room-4f8a63?style=flat-square)](https://findyourfeathers.github.io/reading-room-public/)
-![Kind](https://img.shields.io/badge/Kind-public_room-1f3b2c?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--12--03-3f6e51?style=flat-square)
+[![Open the reading room](https://img.shields.io/badge/open-the_reading_room-8c6aa0?style=flat-square)](https://findyourfeathers.github.io/reading-room-public/)
+![Kind](https://img.shields.io/badge/Kind-public_room-4b3657?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--03-6d517d?style=flat-square)
 ![For](https://img.shields.io/badge/For-visitors-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** FindYourFeathers › `reading-room-public` · public, served by GitHub Pages from `main` · twin of `reading-room` (private): only the paths an owner lists arrive here
